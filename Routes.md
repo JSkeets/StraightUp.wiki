@@ -35,7 +35,7 @@ DELETE `/session` - signs user out
 
 
 ## Frontend Routes
-`/home` - Initial home page with no sesion  
+`/home` - Initial home page with no session  
 `/login`  -New Session  
 `/signup`  -New User  
 `/users/:userId` - Protected Route which will be initial page after login, also user show page with some varying 
