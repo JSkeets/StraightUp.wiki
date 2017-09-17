@@ -1,3 +1,6 @@
 # Wireframes 
 
-The wireframes can be seen at [here](https://app.moqups.com/cmaskeets@gmail.com/dz5Mhl3IMX/view/page/aa9df7b72)
+The wireframes can be seen at [here](https://app.moqups.com/cmaskeets@gmail.com/dz5Mhl3IMX/view/page/aa9df7b72), a github repo with the PNG files can also be found [here](https://github.com/JSkeets/StraightUp/tree/master/Wireframes). Although the PNG files have cut off the labels, it is easier to view the wireframes by following the first link. 
+
+Splash Page(No Session Login)
+![](https://github.com/JSkeets/StraightUp/blob/master/Wireframes/Splash_Page.png)
