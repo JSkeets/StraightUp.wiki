@@ -1,6 +1,7 @@
 # Routes
-
-## API Endpoints
+## Root 
+GET `/` - loads React web app
+## JSON API Endpoints
 
 ### `USERS`
 
@@ -12,7 +13,7 @@ GET `/api/drinks` - returns relevant drink (filtered by data/params), will be us
 GET `/api/drinks/:id` - returns a drink  
 POST `/api/drinks` - creates a drink  
 PATCH `/api/drinks/:id` - edit a drink  
-DELETE `/api/drinks/:id` - remove a drink  
+DELETE `/api/drinks/:id` - remove a drink 
 
 ### `LOCATIONS`
 POST `/api/locations` - Create a location  
@@ -25,14 +26,23 @@ POST `/api/reviews` - Create a review
 DELETE `/api/reviews/:id` - remove a review 
 PATCH `/api/reviews/:id` - edit a review  
 DELETE `/api/reviews/:id` - remove a review
+GET `/api/drink/:id/reviews` - returns a reviews for specific drink
+GET `/api/location/:id/reviews` - returns a reviews for specifc location
+GET `/api/user/:id/reviews` - returns a reviews for specific user
+
+
+### 'SESSION'
+POST '/session' - signs user in 
+DELETE '/session' - signs user out
 
 
 
 
-Frontend Routes
+## Frontend Routes
 
-/login
-/signup
+`/login`
+`/signup`
+`/users/:userId` - Protected Route which will be initial page after login
 /feed - chirp feed, homepage
 /users/:userId - user profile
 /chirps/new - create a chirp
