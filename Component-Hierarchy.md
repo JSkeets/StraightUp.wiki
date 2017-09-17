@@ -34,10 +34,10 @@
 * NewReview
   * NewReviewForm   
 * GlobalRanked  
-  * DrinkIndex 
-        * DrinkIndexItem 
-  * LocationIndex 
-        * LocationIndexItem
+  * DrinkIndex   
+         * DrinkIndexItem 
+  * LocationIndex   
+         * LocationIndexItem
 * LocationIndexItem
    * LocationInfo 
 * DrinkIndexItem
