@@ -10,3 +10,9 @@ Create User Page
 
 Create Session Page 
 ![](https://github.com/JSkeets/StraightUp/blob/master/Wireframes/Create_Session_Page.png)
+
+Home Page After Login 
+https://github.com/JSkeets/StraightUp/blob/master/Wireframes/Home_PageAfter_Login-signup.png
+
+Global Page
+![](https://github.com/JSkeets/StraightUp/blob/master/Wireframes/Global_Page.png)
