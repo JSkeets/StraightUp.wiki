@@ -4,7 +4,7 @@
 
 ### `users`
 
-GET `/api/users` - returns the user information for review feed display
+GET `/api/users` - returns the user information for review feed display  
 POST `/api/users` - sign up
 
 ### drinks
