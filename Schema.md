@@ -17,3 +17,10 @@
 | name        | string    | not null,unique      |
 | description | text      | not null             |
 
+## Locations 
+| Column Name | Data Type | Details              |
+|-------------|-----------|----------------------|
+| id          | integer   | not null,primary key |
+| name        | string    | not null,unique      |
+
+
