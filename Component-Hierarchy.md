@@ -10,6 +10,12 @@
 * Splash Page
     * SignUpForm 
     * SignInForm
+* NavBar 
+   * Logout - destroys session 
+   * ReviewForm -create a review
+   * RankedIndex 
+   * GlobalIndex
+   * CurrentUserShow
 
 Components:
 SessionButtonsContainer + SessionButtons
