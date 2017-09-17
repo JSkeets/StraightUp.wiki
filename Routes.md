@@ -39,12 +39,12 @@ DELETE `/session` - signs user out
 
 
 ## Frontend Routes
-
-`/login`
-`/signup`
-`/users/:userId` - Protected Route which will be initial page after login
-/feed - chirp feed, homepage
+`/home` - Initial home page with no sesion
+`/login`  -New Session
+`/signup`  -New User
+`/users/:userId` - Protected Route which will be initial page after login, also user show page with some varying functionality depending if currentUserId ===  userId  
+`/review/new` - Protected create a new drink/review
+`/drink/:drinkId` - Drink Show Page 
+`/global` -Global show page with global reviews
+`/location/:locationId` - Location Show Page
 /users/:userId - user profile
-/chirps/new - create a chirp
-/chirps/:chirpId - chirp show
-/chirps/:chirpId/edit - update a chirp
