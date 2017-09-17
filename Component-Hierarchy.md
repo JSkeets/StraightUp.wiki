@@ -5,8 +5,8 @@
 * Root
     *  App
       *  NavBar
-..*    MainPage
-..*     Footer
+      *  MainPage
+      *  Footer
 
 
 NavBar
