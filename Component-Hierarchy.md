@@ -2,11 +2,11 @@
 
 ## Functional Component Hierarchy
 
-* Root
+### * Root
 *    App
-*         NavBar
-*         MainPage
-*         Footer
+*    NavBar
+*    MainPage
+*     Footer
 
 
 NavBar
