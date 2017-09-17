@@ -15,7 +15,7 @@ PATCH `/api/drinks/:id` - edit a drink
 DELETE `/api/drinks/:id` - remove a drink  
 
 ### `LOCATIONS`
-POST `/api/locations` - Create a location
+POST `/api/locations` - Create a location  
 GET `/api/locations/:id` - returns an individual location for show page 
 
 ### `REVIEWS`
