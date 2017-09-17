@@ -31,9 +31,9 @@
 | Column Name | Data Type | Details              |
 |-------------|-----------|----------------------|
 | id          | integer   | not null,primary key |
-| drink_id    | integer   | not null             |
-| location_id | integer   | not null             |
-| user_id     | integer   | not null             |
+| drink_id    | integer   | not null, foreign key|
+| location_id | integer   | not null,foreign key |
+| user_id     | integer   | not null,foreign key |
 | rating      | integer   | not null             |
 | body        | text      | not null             |
 | created_at  | datetime  | not null             |
