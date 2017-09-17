@@ -23,4 +23,14 @@
 | id          | integer   | not null,primary key |
 | name        | string    | not null,unique      |
 
+## Reviews 
+| Column Name | Data Type | Details              |
+|-------------|-----------|----------------------|
+| id          | integer   | not null,primary key |
+| drink_id    | integer   | not null             |
+| location_id | integer   | not null             |
+| user_id     | integer   | not null             |
+| rating      | integer   | not null             |
+| body        | text      | not null             |
+
 
