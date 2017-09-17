@@ -7,9 +7,10 @@
           *  NavBar
           *  MainPage
           *  Footer
+## Splash Page
+    * SignUpForm 
+     *SignInForm
 
-
-NavBar
 Components:
 SessionButtonsContainer + SessionButtons
 State: session
