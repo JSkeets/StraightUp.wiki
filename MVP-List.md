@@ -15,6 +15,7 @@
 
 ### 5. Checkins / reviews
 * Users can create a checkin which will feature a drink review, and a location
+* Users will have the ability to edit, or delete their checkin/review
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
