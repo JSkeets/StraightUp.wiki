@@ -52,21 +52,4 @@
               body: "The Drink was Mediocre"
             }
           }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
         }
