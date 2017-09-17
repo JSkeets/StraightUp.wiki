@@ -26,9 +26,23 @@
     * ReviewIndex 
         * ReviewIndexItem 
     * UserProfileItem
-Chirps
+    * RankedDrinks 
+* SignUpForm 
+   * NewUser 
+* SignInForm
+  * NewSession
+* NewReview
+ * NewReviewForm   
+* GlobalRanked  
+  * DrinkIndex 
+      *DrinkIndexItem 
+  * LocationIndex 
+      *LocationIndexItem
+* LocationIndexItem
+   * LocationInfo 
+* DrinkIndexItem
+   * DrinkInfo
 
-ChirpIndexContainer + ChirpIndex
 
 Route: /#/dashboard
 State: chirps, users
