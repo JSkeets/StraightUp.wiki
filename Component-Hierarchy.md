@@ -7,7 +7,7 @@
           *  NavBar
           *  MainPage
           *  Footer
-## Splash Page
+* Splash Page
     * SignUpForm 
      *SignInForm
 
