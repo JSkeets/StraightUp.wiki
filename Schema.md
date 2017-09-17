@@ -15,6 +15,8 @@
 |-------------|-----------|----------------------|
 | id          | integer   | not null,primary key |
 | name        | string    | not null,unique      |
+| created_at  | datetime  | not null             |
+| updated_at  | datetime  | not_null             |
 
 
 ## Locations 
@@ -22,6 +24,8 @@
 |-------------|-----------|----------------------|
 | id          | integer   | not null,primary key |
 | name        | string    | not null,unique      |
+| created_at  | datetime  | not null             |
+| updated_at  | datetime  | not_null             |
 
 ## Reviews 
 | Column Name | Data Type | Details              |
@@ -32,5 +36,7 @@
 | user_id     | integer   | not null             |
 | rating      | integer   | not null             |
 | body        | text      | not null             |
+| created_at  | datetime  | not null             |
+| updated_at  | datetime  | not_null             |
 
 
