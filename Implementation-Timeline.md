@@ -23,3 +23,5 @@
  - Redux for global list 
  - Redux for user profile 
 # Phase 5 CSS/Touch Up (2 Days)
+ - Make the entire website clean and user friendly
+
