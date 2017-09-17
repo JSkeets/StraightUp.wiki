@@ -12,6 +12,21 @@
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
+
 ### 5. Checkins / reviews
+* Users can create a checkin which will feature a drink review, and a location
+* Adequate styling
+* Smooth, bug-free navigation
+* Adequate and appropriate seeds to demonstrate the feature
+
 ### 6. Review feed
+* Users have a feed of their reviews, and access to a global review which will show all users reviews
+* Adequate styling
+* Smooth, bug-free navigation
+* Adequate and appropriate seeds to demonstrate the feature
+
 ### 7. Profile
+* Users have a private profile which will display their number of reviews, and allow review deletion
+* Adequate styling
+* Smooth, bug-free navigation
+* Adequate and appropriate seeds to demonstrate the feature
