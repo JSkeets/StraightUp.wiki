@@ -12,11 +12,22 @@ GET `/api/drinks` - returns relevant drink (filtered by data/params), will be us
 GET `/api/drinks/:id` - returns a drink  
 POST `/api/drinks` - creates a drink  
 PATCH `/api/drinks/:id` - edit a drink  
-DELETE `/api/chirps/:id` - remove a drink  
+DELETE `/api/drinks/:id` - remove a drink  
 
-POST /api/likes - like a chirp
-DELETE /api/likes - unlike a chirp
-Note: likes does not include a GET route because we will have these routes render the api/chirps/show.json.jbuilder view. See Sample State.
+### `LOCATIONS`
+POST `/api/locations` - Create a location
+GET `/api/locations/:id` - returns an individual location for show page 
+
+### `REVIEWS`
+GET `/api/reviews` - returns relevant review (filtered by data/params), will be used for global feed  
+GET `/api/reviews/:id` - returns a review for user show page
+POST `/api/reviews` - Create a review
+DELETE `/api/reviews/:id` - remove a review 
+PATCH `/api/reviews/:id` - edit a review  
+DELETE `/api/reviews/:id` - remove a review
+
+
+
 
 Frontend Routes
 
