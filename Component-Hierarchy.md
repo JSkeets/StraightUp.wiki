@@ -17,14 +17,15 @@
    * GlobalIndex
    * CurrentUserShow
 * Footer 
-  *Link to Github 
-  *Link to LinkedIn
+  * Link to Github 
+  * Link to LinkedIn
 
-Components:
-SessionButtonsContainer + SessionButtons
-State: session
-Note: All other components are rendered inside of MainPage
-
+* User Show
+    * Navbar 
+    * Footer
+    * ReviewIndex 
+        * ReviewIndexItem 
+    * UserProfileItem
 Chirps
 
 ChirpIndexContainer + ChirpIndex
