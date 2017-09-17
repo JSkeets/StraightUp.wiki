@@ -4,3 +4,9 @@ The wireframes can be seen at [here](https://app.moqups.com/cmaskeets@gmail.com/
 
 Splash Page(No Session Login)
 ![](https://github.com/JSkeets/StraightUp/blob/master/Wireframes/Splash_Page.png)
+
+Create User Page 
+![](https://github.com/JSkeets/StraightUp/blob/master/Wireframes/Create_User.png)
+
+Create Session Page 
+![](https://github.com/JSkeets/StraightUp/blob/master/Wireframes/Create_Session_Page.png)
