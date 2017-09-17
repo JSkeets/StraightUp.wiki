@@ -12,7 +12,7 @@ Create Session Page
 ![](https://github.com/JSkeets/StraightUp/blob/master/Wireframes/Create_Session_Page.png)
 
 Home Page After Login 
-https://github.com/JSkeets/StraightUp/blob/master/Wireframes/Home_PageAfter_Login-signup.png
+![](https://github.com/JSkeets/StraightUp/blob/master/Wireframes/Home_PageAfter_Login-signup.png)
 
 Global Page
 ![](https://github.com/JSkeets/StraightUp/blob/master/Wireframes/Global_Page.png)
@@ -21,10 +21,10 @@ Drink Show Page
 ![](https://github.com/JSkeets/StraightUp/blob/master/Wireframes/Drink_Show_Page.png)
 
 Location Show Page 
-![]https://github.com/JSkeets/StraightUp/blob/master/Wireframes/Location_Show_Page.png
+![](https://github.com/JSkeets/StraightUp/blob/master/Wireframes/Location_Show_Page.png)
 
 Top Rated Drinks/Bar Page 
 ![](https://github.com/JSkeets/StraightUp/blob/master/Wireframes/Top_Rated_DrinksBars_Page.png)
 
 User Show Page
- ![](https://github.com/JSkeets/StraightUp/blob/master/Wireframes/User_Show_Page.png)
+![](https://github.com/JSkeets/StraightUp/blob/master/Wireframes/User_Show_Page.png)
