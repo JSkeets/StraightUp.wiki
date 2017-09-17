@@ -2,10 +2,10 @@
 
 ## API Endpoints
 
-### users
+### `users`
 
-GET /api/users - returns the user information for review feed display
-POST /api/users - sign up
+GET `/api/users` - returns the user information for review feed display
+POST `/api/users` - sign up
 
 ### drinks
 GET /api/drinks - returns relevant drink (filtered by data/params), will be used for global feed
