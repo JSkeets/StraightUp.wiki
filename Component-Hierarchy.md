@@ -16,6 +16,9 @@
    * RankedIndex 
    * GlobalIndex
    * CurrentUserShow
+* Footer 
+  *Link to Github 
+  *Link to LinkedIn
 
 Components:
 SessionButtonsContainer + SessionButtons
