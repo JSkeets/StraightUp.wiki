@@ -4,10 +4,10 @@ Straight up is a final project written with rails on the back-end, and react red
 
 This project is a review website for cocktails, and their associated locations
 
-[MVP List](https://github.com/JSkeets/StraightUp/wiki/MVP-List)
-[Wireframes](https://github.com/JSkeets/StraightUp/wiki/Wireframes)
-[Component Hierarchy](https://github.com/JSkeets/StraightUp/wiki/Component-Hierarchy)
-[Sample State](https://github.com/JSkeets/StraightUp/wiki/Sample-State)
-[Routes](https://github.com/JSkeets/StraightUp/wiki/Routes)
-[Schema](https://github.com/JSkeets/StraightUp/wiki/Schema)
-[Implementation Schedule](https://github.com/JSkeets/StraightUp/wiki/Implementation-Timeline)
+[MVP List](https://github.com/JSkeets/StraightUp/wiki/MVP-List)    
+[Wireframes](https://github.com/JSkeets/StraightUp/wiki/Wireframes)    
+[Component Hierarchy](https://github.com/JSkeets/StraightUp/wiki/Component-Hierarchy)   
+[Sample State](https://github.com/JSkeets/StraightUp/wiki/Sample-State)   
+[Routes](https://github.com/JSkeets/StraightUp/wiki/Routes)   
+[Schema](https://github.com/JSkeets/StraightUp/wiki/Schema)    
+[Implementation Schedule](https://github.com/JSkeets/StraightUp/wiki/Implementation-Timeline)    
