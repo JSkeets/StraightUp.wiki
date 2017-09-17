@@ -9,7 +9,7 @@
           *  Footer
 * Splash Page
     * SignUpForm 
-     *SignInForm
+    * SignInForm
 
 Components:
 SessionButtonsContainer + SessionButtons
