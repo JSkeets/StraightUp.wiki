@@ -2,17 +2,17 @@
 
 ## API Endpoints
 
-### `users`
+### `USERS`
 
 GET `/api/users` - returns the user information for review feed display  
 POST `/api/users` - sign up
 
-### drinks
-GET /api/drinks - returns relevant drink (filtered by data/params), will be used for global feed
-GET /api/drinks/:id - returns a drink
-POST /api/drinks - creates a drink
-PATCH /api/drinks/:id - edit a drink
-DELETE /api/chirps/:id - remove a drink
+### `DRINKS`
+GET `/api/drinks` - returns relevant drink (filtered by data/params), will be used for global feed  
+GET `/api/drinks/:id` - returns a drink  
+POST `/api/drinks` - creates a drink  
+PATCH `/api/drinks/:id` - edit a drink  
+DELETE `/api/chirps/:id` - remove a drink  
 
 POST /api/likes - like a chirp
 DELETE /api/likes - unlike a chirp
