@@ -31,9 +31,9 @@ GET `/api/location/:id/reviews` - returns a reviews for specifc location
 GET `/api/user/:id/reviews` - returns a reviews for specific user  
 
 
-### 'SESSION'  
-POST '/session' - signs user in   
-DELETE '/session' - signs user out  
+### `SESSION` 
+POST `/session` - signs user in   
+DELETE `/session` - signs user out  
 
 
 
