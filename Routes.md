@@ -6,7 +6,7 @@ GET `/` - loads React web app
 ### `USERS`
 
 GET `/api/users` - returns the user information for review feed display  
-GET `/api/users/:id` - returns a specific user information
+GET `/api/users/:id` - returns a specific user information    
 POST `/api/users` - sign up
 
 ### `DRINKS`
