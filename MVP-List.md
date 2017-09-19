@@ -27,7 +27,7 @@
 * Adequate and appropriate seeds to demonstrate the feature
 
 ### 7. Profile
-* Users have a private profile which will display their number of reviews, and allow review deletion
+* Users have a profile which will display their number of reviews, and allow review deletion
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
