@@ -14,7 +14,7 @@
 | Column Name | Data Type | Details              |
 |-------------|-----------|----------------------|
 | id          | integer   | not null,primary key |
-| name        | string    | not null,unique      |
+| name        | string    | not null,uniq,indexed|
 | image_url   | string    | optional             |
 | created_at  | datetime  | not null             |
 | updated_at  | datetime  | not_null             |
@@ -32,12 +32,11 @@
 | Column Name | Data Type | Details              |
 |-------------|-----------|----------------------|
 | id          | integer   | not null,primary key |
-| drink_id    | integer   | not null, foreign key|
-| location_id | integer   | not null,foreign key |
-| user_id     | integer   | not null,foreign key |
+| drink_id    | integer   | not null, idx, foreign key|
+| location_id | integer   | not null,idx,foreign key |
+| user_id     | integer   | not null,idx,foreign key |
 | rating      | integer   | not null             |
 | body        | text      | not null             |
 | created_at  | datetime  | not null             |
 | updated_at  | datetime  | not_null             |
-
 
