@@ -44,6 +44,6 @@ DELETE `/api/session` - signs user out
 `/review/new` - Protected create/update a new drink/review  
 `/drink/:drinkId` - Drink Show Page   
 `/global` -Global show page with global reviews  
-`ranked` -Show page for highest rated drink/location    
+`/ranked` -Show page for highest rated drink/location    
 `/location/:locationId` - Location Show Page  
 /users/:userId - user profile  
