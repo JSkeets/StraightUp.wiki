@@ -24,7 +24,16 @@
             image_url: "www.google.com"
           }
         }
-
+        users:{
+          1:{
+            id: 1,
+            username: "Billy Bob",
+          }
+          2:{
+            id: 2,
+            username: "John Doe"
+          }
+        }
         locations: {
           1: {
             id: 1,
