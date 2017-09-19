@@ -7,11 +7,11 @@
           }
 
           errors: {
-            logIn: {errors:[]},
-            signUp: {errors: []},
-            createReview: {errors:[]}
+            logIn: [],
+            signUp: [],
+            createReview:[]
           }
-
+     
           drinks: {
             1: {
               id: 1,
