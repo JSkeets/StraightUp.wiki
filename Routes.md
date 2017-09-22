@@ -16,7 +16,8 @@ POST `/api/drinks` - creates a drink
 
 ### `LOCATIONS`
 POST `/api/locations` - Create a location  
-GET `/api/locations/:id` - returns an individual location for show page 
+GET `/api/locations/:id` - returns an individual location for show page    
+GET `/api/locations - Returns all locations 
 
 ### `REVIEWS`
 GET `/api/reviews` - returns relevant review (filtered by data/params), will be used for global feed  
